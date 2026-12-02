@@ -25,6 +25,16 @@ system, find out why it fails, fix the root cause, and write the process down so
 
 ## 💼 Experience
 
+### Remote Operations, Data Analytics & AI Specialist (Independent Contractor) · Iconic Dermatology & Cosmetic Surgery · Remote (US practice)
+*Nov 2026 – Present · Contract*
+
+- Build operations dashboards and weekly/monthly leadership reports in Google Sheets and Excel, covering
+  call performance (RingCentral), scheduling errors, cancellations, no-shows and outstanding charges.
+- Monitor virtual-assistant productivity (Insightful) and coordinate with front-desk and admin leadership
+  across multiple office locations.
+- Automate repetitive admin workflows with ChatGPT, Claude, Gemini, Google Apps Script and Zapier, within
+  HIPAA privacy requirements.
+
 ### AI Research Task Author (Independent Contractor) · BrowseComp (Meta) · Turing · Remote
 *Sep 2026 – Oct 2026 · Contract*
 
