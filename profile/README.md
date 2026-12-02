@@ -5,7 +5,7 @@
 I run marketplaces with data. I spent **4 years in buyer-side marketplace operations at IndiaMART**,
 India's largest B2B marketplace, working on catalog quality, search relevance, taxonomy and SEO across
 **500+ categories**. More recently I applied the same habits to AI: authoring adversarial benchmark
-tasks and red-teaming frontier models on **Turing's BrowseComp (Meta) project**.
+tasks and red-teaming frontier models as an **independent contractor on Turing's BrowseComp (Meta) project**.
 
 My work comes down to one method, whether it's a product catalog or a language model: **measure the
 system, find out why it fails, fix the root cause, and write the process down so the team can repeat it.**
@@ -25,8 +25,8 @@ system, find out why it fails, fix the root cause, and write the process down so
 
 ## 💼 Experience
 
-### AI Research Task Author · BrowseComp (Meta) · Turing · Remote
-*Sep 2026 – Oct 2026*
+### AI Research Task Author (Independent Contractor) · BrowseComp (Meta) · Turing · Remote
+*Sep 2026 – Oct 2026 · Contract*
 
 - Built **adversarial multi-hop web-research benchmark tasks** with **13–15 independently verifiable
   sub-questions** each, drawn from **4–6 unrelated primary-source domains**, with character-exact answer
@@ -92,7 +92,7 @@ system, find out why it fails, fix the root cause, and write the process down so
 **🛒 eCommerce & Marketplace**
 Catalog operations · Taxonomy & attribute design · Product listing quality · Search relevance · Product
 discoverability · Marketplace analytics · Vendor & seller management · Buyer experience · SLA & escalation
-management · International / cross-border marketplaces · Shopify · Helium 10
+management · International / cross-border marketplaces · Shopify · Helium 10 · Amazon FBA & Seller Central
 
 **🧭 Product Operations & Management**
 Root cause analysis · KPI & funnel analysis · A/B testing · Experiment design · Requirements & ticket
